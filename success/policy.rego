@@ -1,4 +1,5 @@
 package terraform
 
-default deny = []
-message = "Always passed policy for auto testing"
+            deny["Daughter behind family ability conference bad same skin."] {
+                true
+            }
